@@ -83,10 +83,8 @@ les exceptions en réponses HTTP JSON.
 ## 5. Tests automatisés
 Les tests d'intégration utilisent Spring Boot Test et MockMvc : CRUD, validation,
 ressource inexistante, JSON malformé. Exécuter `mvn test`.
+<img width="711" height="360" alt="image" src="https://github.com/user-attachments/assets/d6d618a5-7497-4239-9eaa-f38afe414fa0" />
+<img width="713" height="355" alt="image" src="https://github.com/user-attachments/assets/eedec4e2-03f0-4c76-aa6b-1dc1af110401" />
+<img width="724" height="364" alt="image" src="https://github.com/user-attachments/assets/aad0b410-a72b-4cea-8a0b-19261f5d1e93" />
 
-## 6. Remarques
-- Pas de JPA, de MySQL ni de H2 dans ce LAB 2.
-- ConcurrentHashMap et AtomicLong sont utilisés pour le stockage et les identifiants.
-- Un PUT remplace les données du produit existant.
-- Si le port 8080 est déjà occupé, changer `server.port` dans
-  `application.properties` et adapter `baseUrl` dans Postman.
+
